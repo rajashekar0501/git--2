@@ -1,0 +1,15 @@
+# The print statement outputs text to the screen
+print("Hello, Python!")
+
+# Basic arithmetic (addition, subtraction, multiplication, division)
+a = 10
+b = 5
+
+sum_result = a + b
+print(f"The sum of {a} and {b} is {sum_result}")
+
+# A simple conditional statement
+if sum_result > 10:
+    print("The sum is greater than 10.")
+else:
+    print("The sum is 10 or less.")
